@@ -1,11 +1,11 @@
 <a href="https://analyticalmid.com.br"><img src="assets/banner.png" width="100%" alt="mid analytical. Engenharia de dados, BI e automação com IA."></a>
 
-### O que entregamos
+### O que faço
 
 <p align="center">
-  <img src="assets/card-dados.png" width="270" alt="Dados: painéis do ERP. Margem, carteira e estoque atualizados todo dia.">
-  <img src="assets/card-automacao.png" width="270" alt="Automação: alertas e agentes. Avisos e respostas no WhatsApp com os dados da empresa.">
-  <img src="assets/card-produto.png" width="270" alt="Produto: sistemas sob medida. CRM, financeiro e painéis do jeito da operação.">
+  <img src="assets/card-dados.png" width="270" alt="Dados: pipelines e modelagem. ETL, SQL e dbt, da origem ao data warehouse.">
+  <img src="assets/card-bi.png" width="270" alt="BI: painéis e indicadores. Power BI com modelo e DAX prontos para o negócio.">
+  <img src="assets/card-ia.png" width="270" alt="IA: automação e agentes. Fluxos em n8n e agentes de IA sobre os dados.">
 </p>
 
 ### Stack
@@ -27,8 +27,4 @@
 
 ---
 
-**Diagnóstico de dados · 30 min · gratuito.** Mostramos os três números que olharíamos primeiro no seu ERP.
-
-<a href="https://analyticalmid.com.br"><img src="assets/botao.png" width="300" alt="Agendar diagnóstico"></a>
-
-[analyticalmid.com.br](https://analyticalmid.com.br) · [Instagram](https://instagram.com/mid.analytical) · contato@analyticalmid.com.br
+**Disponível para projetos PJ** · contato@analyticalmid.com.br · [analyticalmid.com.br](https://analyticalmid.com.br)
