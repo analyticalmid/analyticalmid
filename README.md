@@ -1,4 +1,4 @@
-<a href="https://analyticalmid.com.br"><img src="assets/banner.png" width="100%" alt="mid analytical. Os dados do seu ERP viram margem, caixa e decisão."></a>
+<a href="https://analyticalmid.com.br"><img src="assets/banner.png" width="100%" alt="mid analytical. Engenharia de dados, BI e automação com IA."></a>
 
 ### O que entregamos
 
