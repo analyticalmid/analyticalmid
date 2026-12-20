@@ -34,6 +34,10 @@
 Implantação de ponta a ponta: extração dos bancos Firebird e PostgreSQL, data lake, tratamento e data warehouse, e dashboards em Power BI para diretoria, gerência, vendedores e o programa de excelência. Inclui a cobrança automática de boletos pelo WhatsApp.<br>
 <sub>Firebird · PostgreSQL · Data lake · Data warehouse · Power BI · WhatsApp</sub>
 
+**Indicadores para uma empresa de esterilização de material cirúrgico**<br>
+Dados do PostgreSQL e das planilhas Excel da operação reunidos num data lake, tratados em Python e entregues num painel de indicadores em Power BI com atualização agendada pelo gateway.<br>
+<sub>PostgreSQL · Excel · Data lake · Python · Power BI Gateway</sub>
+
 **BI comercial para uma distribuidora de carnes**<br>
 Painel de faturamento, metas e carteira de clientes lendo direto do PostgreSQL do ERP, com login por perfil. Publicado em domínio próprio por túnel, sem expor o banco à internet.<br>
 <sub>PostgreSQL · Node.js · JWT · Cloudflare Tunnel</sub>
