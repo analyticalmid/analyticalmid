@@ -28,6 +28,20 @@
   <img src="assets/stack-nextdotjs.png" width="155" alt="Next.js">
 </p>
 
+### Projetos
+
+**BI comercial para uma distribuidora de carnes**<br>
+Painel de faturamento, metas e carteira de clientes lendo direto do PostgreSQL do ERP, com login por perfil. Publicado em domínio próprio por túnel, sem expor o banco à internet.<br>
+<sub>PostgreSQL · Node.js · JWT · Cloudflare Tunnel</sub>
+
+**CRM comercial multi-inquilino**<br>
+Leads, funil em Kanban, follow-ups e gestão da equipe de vendas, com respostas prontas e envio pelo WhatsApp registrado no histórico do lead.<br>
+<sub>Next.js · TypeScript · Supabase (Postgres com RLS) · WhatsApp</sub>
+
+**CRM operacional para revendas de veículos e lava-jatos**<br>
+Estoque, propostas, vendas, comandas, financeiro e atendimento via WhatsApp, com assinatura e provisionamento da conta pelo Stripe.<br>
+<sub>Next.js · React · TypeScript · Supabase · Stripe</sub>
+
 **Código aberto:** [data-workflow](https://github.com/analyticalmid/data-workflow), um workflow de dados para Claude Code (revisão de SQL, pandas, ETL, Power BI e qualidade de dados).
 
 ---
