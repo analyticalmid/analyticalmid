@@ -31,8 +31,8 @@
 ### Projetos
 
 **Cultura de dados em uma distribuidora de cosméticos**<br>
-Implantação de ponta a ponta: extração dos bancos Firebird e PostgreSQL, data lake, tratamento e data warehouse, e dashboards em Power BI para diretoria, gerência, vendedores e o programa de excelência. Inclui a cobrança automática de boletos pelo WhatsApp.<br>
-<sub>Firebird · PostgreSQL · Data lake · Data warehouse · Power BI · WhatsApp</sub>
+Implantação de ponta a ponta: extração dos bancos Firebird e PostgreSQL, data lake, tratamento em Python e data warehouse, e dashboards em Power BI para diretoria, gerência, vendedores e o programa de excelência, com publicação e RLS para cada perfil ver só os seus dados. Inclui a cobrança automática de boletos pelo WhatsApp.<br>
+<sub>Firebird · PostgreSQL · Python · Data lake · Data warehouse · Power BI (RLS) · WhatsApp</sub>
 
 **Indicadores para uma empresa de esterilização de material cirúrgico**<br>
 Dados do PostgreSQL e das planilhas Excel da operação reunidos num data lake, tratados em Python e entregues num painel de indicadores em Power BI com atualização agendada pelo gateway.<br>
@@ -54,4 +54,4 @@ Estoque, propostas, vendas, comandas, financeiro e atendimento via WhatsApp, com
 
 ---
 
-**Disponível para projetos PJ** · contato@analyticalmid.com.br · [analyticalmid.com.br](https://analyticalmid.com.br)
+**Disponível para projetos PJ** · contato.analyticalmid@gmail.com · [analyticalmid.com.br](https://analyticalmid.com.br)
